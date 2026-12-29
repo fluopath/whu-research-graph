@@ -1,0 +1,453 @@
+[
+  {
+    "id": "whu-hi",
+    "name": "WHU-Hi",
+    "team": "RSIDEA",
+    "category": "农业遥感",
+    "task": "高光谱作物分类",
+    "summary": "龙口、汉川、洪湖三个湖北农区的无人机高光谱影像，可用于精细作物分类。",
+    "keywords": "无人机 农田 精准农业 湖北 龙口 洪湖 汉川 无人机遥感 UAV hyperspectral crop classification LongKou HanChuan HongHu",
+    "source": "https://rsidea.whu.edu.cn/resource_WHUHi_sharing.htm",
+    "access": "下载前需填写来源站问卷。",
+    "papers": [],
+    "versions": [
+      "LongKou",
+      "HanChuan",
+      "HongHu"
+    ],
+    "visibility": "public-index"
+  },
+  {
+    "id": "building",
+    "name": "WHU Building Dataset",
+    "team": "GPCV",
+    "category": "建筑测绘",
+    "task": "多源建筑物提取",
+    "summary": "汇集航空与卫星影像，可用于比较不同来源影像中的建筑提取方法。",
+    "keywords": "房屋 建筑物 屋顶 建筑分割 satellite aerial remote sensing",
+    "source": "https://gpcv.whu.edu.cn/data/building_dataset.html",
+    "access": "请按来源页的使用和引用说明获取。",
+    "papers": [
+      [
+        "Fully Convolutional Networks for Multi-Source Building Extraction from An Open Aerial and Satellite Imagery Dataset",
+        "10.1109/TGRS.2018.2858817"
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "dota",
+    "name": "DOTA",
+    "team": "CAPTAIN-WHU",
+    "category": "目标检测",
+    "task": "航拍目标检测",
+    "summary": "面向航空影像的旋转目标检测基准。使用前先核对版本，不同版本的类别和实例标注有差异。",
+    "keywords": "目标识别 旋转框 遥感 飞机 object detection aerial",
+    "source": "https://captain-whu.github.io/DOTA/",
+    "access": "由项目主页进入各版本说明和申请入口。",
+    "papers": [
+      [
+        "Object Detection in Aerial Images: A Large-Scale Benchmark and Challenges",
+        "10.1109/TPAMI.2021.3117983"
+      ],
+      [
+        "DOTA: A Large-Scale Dataset for Object Detection in Aerial Images",
+        ""
+      ]
+    ],
+    "versions": [
+      "v1.0",
+      "v1.5",
+      "v2.0"
+    ],
+    "visibility": "public-index"
+  },
+  {
+    "id": "bijie",
+    "name": "Bijie Landslide",
+    "team": "GPCV",
+    "category": "灾害监测",
+    "task": "毕节滑坡识别",
+    "summary": "结合卫星影像与数字高程数据，辅助定位山地滑坡区域。",
+    "keywords": "地质灾害 山体滑坡 毕节 贵州 DEM 遥感",
+    "source": "https://gpcv.whu.edu.cn/data/Bijie_pages.html",
+    "access": "在原始页面核对数据范围与许可。",
+    "papers": [
+      [
+        "Landslide detection from an open satellite imagery and digital elevation model dataset using attention boosted convolutional neural networks",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "cloud",
+    "name": "WHU Cloud",
+    "team": "GPCV",
+    "category": "影像处理",
+    "task": "云检测与去云",
+    "summary": "提供含云影像、历史无云影像和相关标注，适合研究多时相影像修复。",
+    "keywords": "云层 云影 补全 卫星 遥感 Landsat 8",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_Cloud_Dataset.html",
+    "access": "在原始页面核对数据范围与许可。",
+    "papers": [
+      [
+        "Simultaneous Cloud Detection and Removal From Bitemporal Remote Sensing Images Using Cascade Convolutional Neural Networks",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "roof",
+    "name": "WHU-Roof10K",
+    "team": "GPCV",
+    "category": "建筑测绘",
+    "task": "屋顶结构重建",
+    "summary": "包含 10,575 张屋顶图像。标注提供角点位置与拓扑连接，可用于屋顶结构提取。",
+    "keywords": "建筑物 房屋 角点 高分辨率 遥感 屋顶",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_Roof10K_Dataset.html",
+    "access": "在原始页面核对数据范围与许可。",
+    "papers": [],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "maduo",
+    "name": "Maduo Earthquake Crack",
+    "team": "GPCV",
+    "category": "灾害监测",
+    "task": "玛多地震裂缝检测",
+    "summary": "高分辨率航空影像中的地震裂缝数据，可用于地表破裂检测。",
+    "keywords": "青海 地震 灾害 裂缝 无人机 遥感",
+    "source": "https://gpcv.whu.edu.cn/data/Maduo_Dataset.html",
+    "access": "在原始页面核对数据范围与许可。",
+    "papers": [
+      [
+        "Earthquake Crack Detection from Aerial Images Using a Deformable Convolutional Neural Network",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "mts12",
+    "name": "MTS12",
+    "team": "GPCV",
+    "category": "地表分类",
+    "task": "多时相土地覆盖分类",
+    "summary": "覆盖斯洛文尼亚的 2019 年光学和雷达时间序列，可比较不同时间建模方法。",
+    "keywords": "土地利用 地表覆盖 遥感 卫星 雷达 时序 Sentinel-1 Sentinel-2 SAR",
+    "source": "https://gpcv.whu.edu.cn/data/dataset12/dataset12.html",
+    "access": "在原始页面核对数据范围与许可。",
+    "papers": [
+      [
+        "CNN, RNN, or ViT? An evaluation of different deep learning architectures for spatio-temporal representation of Sentinel time series",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "osv",
+    "name": "OSV",
+    "team": "GPCV",
+    "category": "目标检测",
+    "task": "全景街景目标检测",
+    "summary": "街道场景的全景影像，可用于比较球面投影下的目标定位。",
+    "keywords": "全向 street view panoramic spherical object detection",
+    "source": "https://gpcv.whu.edu.cn/data/osv_page.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "Grid based Spherical CNN for Object Detection from Panoramic Images",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "gf2",
+    "name": "GF2 · 3DFGC",
+    "team": "GPCV",
+    "category": "农业遥感",
+    "task": "高分二号多光谱影像",
+    "summary": "含可见光与近红外波段。总目录列为作物分类，详情页写作变化检测，使用前应核查标注。",
+    "keywords": "GF-2 近红外 高分二号 3DFGC",
+    "source": "https://gpcv.whu.edu.cn/data/3DFGC_pages.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "Learning discriminative spatiotemporal features for precise crop classification from multi-temporal satellite images",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "mvs",
+    "name": "WHU MVS / Stereo",
+    "team": "GPCV",
+    "category": "三维测绘",
+    "task": "多视立体匹配",
+    "summary": "贵州湄潭航摄场景和深度图标签，用于检验多视影像重建。",
+    "keywords": "贵州 湄潭 multiview stereo 航空摄影 三维重建",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_MVS_Stereo_dataset.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "A Novel Recurrent Encoder-Decoder Structure for Large-Scale Multi-view Stereo Reconstruction from An Open Aerial Dataset",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "pylon",
+    "name": "Ningbo Pylon",
+    "team": "GPCV",
+    "category": "目标检测",
+    "task": "输电塔检测",
+    "summary": "宁波地区的航摄影像，适合研究电力设施的识别与定位。",
+    "keywords": "宁波 电塔 铁塔 pylon 输电线路",
+    "source": "https://gpcv.whu.edu.cn/data/Ningbo_Pylon_dataset.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "A New Spatial-Oriented Object Detection Framework for Remote Sensing Images",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "tlc",
+    "name": "WHU TLC",
+    "team": "GPCV",
+    "category": "三维测绘",
+    "task": "卫星影像与高程数据",
+    "summary": "提供卫星影像、RPC 和 DSM。总目录与详情页对任务的描述不一致，请以原始论文与数据说明确认用途。",
+    "keywords": "RPC 数据集 DSM 卫星摄影测量 立体匹配",
+    "source": "https://gpcv.whu.edu.cn/data/whu_tlc.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "Rational Polynomial Camera Model Warping for Deep Learning Based Satellite Multi-View Stereo Matching",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "mix-raster",
+    "name": "WHU-Mix · Raster",
+    "team": "GPCV",
+    "category": "建筑测绘",
+    "task": "建筑物栅格分割",
+    "summary": "来自多个城市的栅格样本，可用于跨城市泛化评估。",
+    "keywords": "raster 建筑物提取 栅格标注 building",
+    "source": "https://gpcv.whu.edu.cn/data/whu-mix%28raster%29/whu_mix%20%28raster%29.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "A diverse large-scale building dataset and a novel plug-and-play domain generalization method for building extraction",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "mix-vector",
+    "name": "WHU-Mix · Vector",
+    "team": "GPCV",
+    "category": "建筑测绘",
+    "task": "建筑物轮廓矢量化",
+    "summary": "提供建筑轮廓矢量标注，可与栅格版对照选择。",
+    "keywords": "vector 矢量 建筑物提取 building contour",
+    "source": "https://gpcv.whu.edu.cn/data/whu-mix%20%28vector%29/whu_mix%28vector%29.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "BuildMapper: A Fully Learnable Framework for Vectorized Building Contour Extraction",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "omvs",
+    "name": "WHU-OMVS",
+    "team": "GPCV",
+    "category": "三维测绘",
+    "task": "倾斜影像三维重建",
+    "summary": "五视角影像，训练部分使用渲染数据，测试部分使用真实航摄数据。",
+    "keywords": "斜摄影 多视立体匹配 深度图 oblique stereo",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_OMVS_dataset/WHU_dataset.htm",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "Deep learning based multi-view stereo matching and 3D scene reconstruction from oblique aerial images",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "aerial-video",
+    "name": "WHU Aerial Video",
+    "team": "GPCV",
+    "category": "三维测绘",
+    "task": "无人机视频定位与重建",
+    "summary": "含两条不同航线的视频、关键帧和位姿真值，可评测运动恢复结构。",
+    "keywords": "SfM 关键帧 地面控制点 视频摄影测量 航拍视频",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_Areial_Video_Dataset.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "Efficient Structure from Motion for Large-Size Videos from An Open Outdoor UAV Dataset",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "gcd",
+    "name": "WHU-GCD",
+    "team": "GPCV",
+    "category": "影像处理",
+    "task": "生成式变化检测",
+    "summary": "利用语义分割样本构建影像对，配套变化标注。",
+    "keywords": "生成式 变化检测 generative change detection",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_Generative_Change_Detection_Dataset.html",
+    "access": "目录索引。请在团队来源页确认用途、版本与许可。",
+    "papers": [
+      [
+        "Open-vocabulary generative vision-language models for creating a large-scale remote sensing change detection dataset",
+        ""
+      ]
+    ],
+    "versions": [],
+    "visibility": "public-index"
+  },
+  {
+    "id": "whu-ohs",
+    "name": "WHU-OHS",
+    "team": "遥感信息工程学院等",
+    "category": "地表分类",
+    "task": "大范围高光谱分类",
+    "summary": "面向大范围高光谱影像分类任务的基准。",
+    "keywords": "高光谱 遥感 hyperspectral WHU-OHS: A benchmark dataset for large-scale Hyperspectral Image classification 10.5281/zenodo.7258034",
+    "source": "https://doi.org/10.5281/zenodo.7258034",
+    "visibility": "public-index",
+    "access": "登记许可 CC BY 4.0。具体使用范围以相应版本来源页为准。",
+    "papers": [],
+    "versions": [
+      "10.5281/zenodo.7258035"
+    ]
+  },
+  {
+    "id": "whu-rroad",
+    "name": "WHU-RRoad",
+    "team": "遥感信息工程学院等",
+    "category": "道路交通",
+    "task": "乡村道路提取",
+    "summary": "高分辨率遥感影像上的农村道路提取基准。",
+    "keywords": "道路分割 遥感 rural road WHU-RRoad: A high-resolution remote sensing benchmark dataset for rural road extraction 10.57760/sciencedb.09181",
+    "source": "https://doi.org/10.57760/sciencedb.09181",
+    "visibility": "public-index",
+    "access": "登记许可 CC BY-NC-SA 4.0。具体使用范围以相应版本来源页为准。",
+    "papers": [],
+    "versions": []
+  },
+  {
+    "id": "whu-hrtcc",
+    "name": "WHU-HRTCC",
+    "team": "武汉大学（团队待核）",
+    "category": "影像处理",
+    "task": "高分系列薄云校正",
+    "summary": "用于研究高分系列遥感影像中的薄云校正。",
+    "keywords": "遥感 GF thin cloud WHU-HRTCC: A Benchmark Dataset for Thin Cloud Correction in High-Resolution GF-Series Remote Sensing Imagery 10.57760/sciencedb.j00232.0000z",
+    "source": "https://doi.org/10.57760/sciencedb.j00232.0000z",
+    "visibility": "public-index",
+    "access": "登记许可 CC BY-NC-ND 4.0。具体使用范围以相应版本来源页为准。",
+    "papers": [],
+    "versions": []
+  },
+  {
+    "id": "whu-casm",
+    "name": "WHU-CASM-UGM2025",
+    "team": "武汉大学（团队待核）",
+    "category": "地球物理",
+    "task": "全球重力场模型",
+    "summary": "联合全球重力场模型，最高阶次达 11000。",
+    "keywords": "大地测量 gravity WHU-CASM-UGM2025 The combined global gravity field model up to degree and order 11000 10.5880/icgem.2026.002",
+    "source": "https://doi.org/10.5880/icgem.2026.002",
+    "visibility": "public-index",
+    "access": "登记许可 CC BY 4.0。具体使用范围以相应版本来源页为准。",
+    "papers": [],
+    "versions": []
+  },
+  {
+    "id": "aerosol",
+    "name": "WHU Aerosol",
+    "team": "武汉大学（团队待核）",
+    "category": "大气科学",
+    "task": "气溶胶观测",
+    "summary": "武汉大学站点气溶胶信息。源站标注为受限访问，仅展示公开目录信息。",
+    "keywords": "大气 aerosol Aerosol information from WHU site 10.5281/zenodo.3509955",
+    "source": "https://doi.org/10.5281/zenodo.3509955",
+    "visibility": "public-index",
+    "access": "文件受限 · 仅可查看公开目录，未获取原文件。",
+    "papers": [],
+    "versions": [
+      "10.5281/zenodo.3509956"
+    ]
+  },
+  {
+    "id": "rt-gim",
+    "name": "RT-GIMs",
+    "team": "卫星导航定位技术研究中心等",
+    "category": "地球物理",
+    "task": "全球电离层图",
+    "summary": "融合多机构实时电离层产品，记录全球垂直电子含量。",
+    "keywords": "电离层 GNSS ionosphere 电子含量 Global Ionosphere Maps of vertical electron content combined in real-time from the RT-GIMs of CAS, CNES, UPC-IonSAT, and WHU International GNSS Service (IGS) centers (from Dec 1, 2020, to March 1, 2021) 10.5281/zenodo.4651444",
+    "source": "https://doi.org/10.5281/zenodo.4651444",
+    "visibility": "public-index",
+    "access": "登记许可 CC BY 4.0。具体使用范围以相应版本来源页为准。",
+    "papers": [],
+    "versions": [
+      "10.5281/zenodo.4651445",
+      "10.5281/zenodo.5042622"
+    ]
+  },
+  {
+    "id": "eptgodd",
+    "name": "EPTGODD-WHU",
+    "team": "测绘遥感信息工程国家重点实验室",
+    "category": "气候科学",
+    "task": "降水与气温集成数据",
+    "summary": "基于 CMIP6 全球气候模型的降水和气温集成数据。",
+    "keywords": "气候 CMIP6 温度 气象 climate EPTGODD-WHU: Ensemble Precipitation and Temperature from CMIP6 GCMs optimized by OLS-DT-DNN methods integration (1850-2100) 10.5281/zenodo.6565573",
+    "source": "https://doi.org/10.5281/zenodo.6565573",
+    "visibility": "public-index",
+    "access": "登记许可 CC BY 4.0。具体使用范围以相应版本来源页为准。",
+    "papers": [],
+    "versions": [
+      "10.5281/zenodo.6565574"
+    ]
+  }
+]

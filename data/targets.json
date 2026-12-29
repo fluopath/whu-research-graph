@@ -1,0 +1,27 @@
+{
+  "10.1038/s42005-026-02760-y": {
+    "title": "Quantifying opinion homophily in online social networks from a bounded confidence perspective",
+    "kind": "journal-article",
+    "source": "https://api.crossref.org/works/10.1038/s42005-026-02760-y"
+  },
+  "10.48550/arxiv.2510.09132": {
+    "title": "Gravitational lensing of gravitational waves: universal characteristics of strongly lensed memory waveforms",
+    "kind": "Preprint",
+    "source": "https://api.datacite.org/dois/10.48550/arxiv.2510.09132"
+  },
+  "10.1029/2022gl099237": {
+    "title": "Saturn Anomalous Myriametric Radiation, a New Type of Saturn Radio Emission Revealed by Cassini",
+    "kind": "journal-article",
+    "source": "https://api.crossref.org/works/10.1029/2022gl099237"
+  },
+  "10.3847/1538-4357/ac0af1": {
+    "title": "Statistical Study on Spatial Distribution and Polarization of Saturn Narrowband Emissions",
+    "kind": "journal-article",
+    "source": "https://api.crossref.org/works/10.3847/1538-4357/ac0af1"
+  },
+  "10.1016/j.cpc.2026.110072": {
+    "title": "TBPLaS 2.0: A tight-binding package for large-scale simulation",
+    "kind": "journal-article",
+    "source": "https://api.crossref.org/works/10.1016/j.cpc.2026.110072"
+  }
+}

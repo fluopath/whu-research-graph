@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env*
+web/catalog.tmp
+data/graph.json
+data/ror-index.json
+data/ror-page-*.json
+campus*.json
+*.log
+.venv/

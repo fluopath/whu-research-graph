@@ -1,0 +1,138 @@
+{
+  "Fully Convolutional Networks for Multi-Source Building Extraction from An Open Aerial and Satellite Imagery Dataset": {
+    "dataset": "building",
+    "source": "https://gpcv.whu.edu.cn/data/building_dataset.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/tgrs.2018.2858817",
+    "crossref_title": "Fully Convolutional Networks for Multisource Building Extraction From an Open Aerial and Satellite Imagery Data Set",
+    "year": 2019
+  },
+  "Object Detection in Aerial Images: A Large-Scale Benchmark and Challenges": {
+    "dataset": "dota",
+    "source": "https://captain-whu.github.io/DOTA/",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/tpami.2021.3117983",
+    "crossref_title": "Object Detection in Aerial Images: A Large-Scale Benchmark and Challenges",
+    "year": 2022
+  },
+  "DOTA: A Large-Scale Dataset for Object Detection in Aerial Images": {
+    "dataset": "dota",
+    "source": "https://captain-whu.github.io/DOTA/",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/cvpr.2018.00418",
+    "crossref_title": "DOTA: A Large-Scale Dataset for Object Detection in Aerial Images",
+    "year": 2018
+  },
+  "Landslide detection from an open satellite imagery and digital elevation model dataset using attention boosted convolutional neural networks": {
+    "dataset": "bijie",
+    "source": "https://gpcv.whu.edu.cn/data/Bijie_pages.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1007/s10346-020-01353-2",
+    "crossref_title": "Landslide detection from an open satellite imagery and digital elevation model dataset using attention boosted convolutional neural networks",
+    "year": 2020
+  },
+  "Simultaneous Cloud Detection and Removal From Bitemporal Remote Sensing Images Using Cascade Convolutional Neural Networks": {
+    "dataset": "cloud",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_Cloud_Dataset.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/tgrs.2020.2994349",
+    "crossref_title": "Simultaneous Cloud Detection and Removal From Bitemporal Remote Sensing Images Using Cascade Convolutional Neural Networks",
+    "year": 2021
+  },
+  "Earthquake Crack Detection from Aerial Images Using a Deformable Convolutional Neural Network": {
+    "dataset": "maduo",
+    "source": "https://gpcv.whu.edu.cn/data/Maduo_Dataset.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/tgrs.2022.3183157",
+    "crossref_title": "Earthquake Crack Detection From Aerial Images Using a Deformable Convolutional Neural Network",
+    "year": 2022
+  },
+  "CNN, RNN, or ViT? An evaluation of different deep learning architectures for spatio-temporal representation of Sentinel time series": {
+    "dataset": "mts12",
+    "source": "https://gpcv.whu.edu.cn/data/dataset12/dataset12.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/jstars.2022.3219816",
+    "crossref_title": "CNN, RNN, or ViT? An Evaluation of Different Deep Learning Architectures for Spatio-Temporal Representation of Sentinel Time Series",
+    "year": 2023
+  },
+  "Efficient Structure from Motion for Large-Size Videos from An Open Outdoor UAV Dataset": {
+    "dataset": "aerial-video",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_Areial_Video_Dataset.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.3390/s24103039",
+    "crossref_title": "Efficient Structure from Motion for Large-Size Videos from an Open Outdoor UAV Dataset",
+    "year": 2024
+  },
+  "Open-vocabulary generative vision-language models for creating a large-scale remote sensing change detection dataset": {
+    "dataset": "gcd",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_Generative_Change_Detection_Dataset.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1016/j.isprsjprs.2025.04.023",
+    "crossref_title": "Open-vocabulary generative vision-language models for creating a large-scale remote sensing change detection dataset",
+    "year": 2025
+  },
+  "Grid based Spherical CNN for Object Detection from Panoramic Images": {
+    "dataset": "osv",
+    "source": "https://gpcv.whu.edu.cn/data/osv_page.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.3390/s19112622",
+    "crossref_title": "Grid Based Spherical CNN for Object Detection from Panoramic Images",
+    "year": 2019
+  },
+  "Learning discriminative spatiotemporal features for precise crop classification from multi-temporal satellite images": {
+    "dataset": "gf2",
+    "source": "https://gpcv.whu.edu.cn/data/3DFGC_pages.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1080/01431161.2019.1699973",
+    "crossref_title": "Learning discriminative spatiotemporal features for precise crop classification from multi-temporal satellite images",
+    "year": 2019
+  },
+  "A Novel Recurrent Encoder-Decoder Structure for Large-Scale Multi-view Stereo Reconstruction from An Open Aerial Dataset": {
+    "dataset": "mvs",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_MVS_Stereo_dataset.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/cvpr42600.2020.00609",
+    "crossref_title": "A Novel Recurrent Encoder-Decoder Structure for Large-Scale Multi-View Stereo Reconstruction From an Open Aerial Dataset",
+    "year": 2020
+  },
+  "A New Spatial-Oriented Object Detection Framework for Remote Sensing Images": {
+    "dataset": "pylon",
+    "source": "https://gpcv.whu.edu.cn/data/Ningbo_Pylon_dataset.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/tgrs.2021.3127232",
+    "crossref_title": "A New Spatial-Oriented Object Detection Framework for Remote Sensing Images",
+    "year": 2022
+  },
+  "Rational Polynomial Camera Model Warping for Deep Learning Based Satellite Multi-View Stereo Matching": {
+    "dataset": "tlc",
+    "source": "https://gpcv.whu.edu.cn/data/whu_tlc.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/iccv48922.2021.00609",
+    "crossref_title": "Rational Polynomial Camera Model Warping for Deep Learning Based Satellite Multi-View Stereo Matching",
+    "year": 2021
+  },
+  "A diverse large-scale building dataset and a novel plug-and-play domain generalization method for building extraction": {
+    "dataset": "mix-raster",
+    "source": "https://gpcv.whu.edu.cn/data/whu-mix%28raster%29/whu_mix%20%28raster%29.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1109/jstars.2023.3268176",
+    "crossref_title": "A Diverse Large-Scale Building Dataset and a Novel Plug-and-Play Domain Generalization Method for Building Extraction",
+    "year": 2023
+  },
+  "BuildMapper: A Fully Learnable Framework for Vectorized Building Contour Extraction": {
+    "dataset": "mix-vector",
+    "source": "https://gpcv.whu.edu.cn/data/whu-mix%20%28vector%29/whu_mix%28vector%29.html",
+    "relationship": "source_listed_paper",
+    "doi": "10.1016/j.isprsjprs.2023.01.015",
+    "crossref_title": "BuildMapper: A fully learnable framework for vectorized building contour extraction",
+    "year": 2023
+  },
+  "Deep learning based multi-view stereo matching and 3D scene reconstruction from oblique aerial images": {
+    "dataset": "omvs",
+    "source": "https://gpcv.whu.edu.cn/data/WHU_OMVS_dataset/WHU_dataset.htm",
+    "relationship": "source_listed_paper",
+    "doi": "10.1016/j.isprsjprs.2023.08.015",
+    "crossref_title": "Deep learning based multi-view stereo matching and 3D scene reconstruction from oblique aerial images",
+    "year": 2023
+  }
+}

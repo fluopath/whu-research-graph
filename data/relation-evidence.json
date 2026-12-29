@@ -1,0 +1,44 @@
+{
+  "10.57760/sciencedb.cjae.00146": [
+    {
+      "doi": "10.13287/j.1001-9332.202603.050",
+      "relation": "IsSupplementTo",
+      "also_local": true
+    }
+  ],
+  "10.5281/zenodo.20587477": [
+    {
+      "doi": "10.1038/s42005-026-02760-y",
+      "relation": "IsSupplementTo",
+      "also_local": true
+    }
+  ],
+  "10.5281/zenodo.21394147": [
+    {
+      "doi": "10.48550/arxiv.2510.09132",
+      "relation": "IsSupplementTo",
+      "also_local": true
+    }
+  ],
+  "10.25935/8may-4320": [
+    {
+      "doi": "10.1029/2022gl099237",
+      "relation": "IsSupplementTo",
+      "also_local": true
+    }
+  ],
+  "10.25935/zmmz-ca38": [
+    {
+      "doi": "10.3847/1538-4357/ac0af1",
+      "relation": "IsSupplementTo",
+      "also_local": true
+    }
+  ],
+  "10.17632/pwv6y82bg3": [
+    {
+      "doi": "10.1016/j.cpc.2026.110072",
+      "relation": "IsSupplementTo",
+      "also_local": true
+    }
+  ]
+}

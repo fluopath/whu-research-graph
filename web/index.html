@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>武汉大学科学数据中心 · 科研数据图谱</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="vendor/cytoscape.min.js"></script>
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/graph.js"></script>
+    <script defer src="js/details.js"></script>
+    <script defer src="js/campus.js"></script>
+    <script defer src="js/actions.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a href="#" id="brand"
+          ><span>武汉大学</span><strong>科学数据中心</strong></a
+        >
+        <nav>
+          <button data-view="home">科研工作台</button
+          ><button data-view="graph">图谱探索</button
+          ><button data-view="campus">校内多模库</button>
+        </nav>
+        <button id="origin">数据来源 ↗</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="intro">
+        <div>
+          <h1>科研数据与团队成果</h1>
+          <p>查找数据集、论文与学者，沿着合作关系追踪成果的来源和使用情况。</p>
+        </div>
+        <div id="metrics"></div>
+      </section>
+      <form id="search">
+        <span class="lens">⌕</span
+        ><input
+          type="search"
+          id="q"
+          autocomplete="off"
+          aria-label="统一检索"
+          placeholder="输入团队、学者、论文题名、数据集或 DOI"
+        /><button type="button" id="advanced">筛选 ▾</button
+        ><button class="primary">检索</button>
+      </form>
+      <div id="filters" hidden>
+        <label
+          >范围<select id="scope">
+            <option value="">全部来源</option>
+            <option>精选</option>
+            <option>校内多模库</option>
+            <option>武大署名</option>
+            <option>扩展目录</option>
+            <option>公开论文</option>
+          </select></label
+        ><label
+          >关系<select id="relation">
+            <option value="">全部关系</option>
+          </select></label
+        ><label
+          >年份<select id="year">
+            <option value="">全部年份</option>
+          </select></label
+        ><button id="clear">清除筛选</button>
+      </div>
+      <div class="quick">
+        <span>试一试</span><button data-pick="d:building">建筑物提取</button
+        ><button data-pick="d:whu-hi">WHU-Hi</button
+        ><button data-pick="t:GPCV">GPCV</button
+        ><button data-live="lookup">按姓名查校内学者</button
+        ><button data-pick="d:whu-ohs">WHU-OHS</button
+        ><button id="reset">重置工作台</button>
+      </div>
+      <section id="camp" hidden></section>
+      <section id="board">
+        <section id="results" class="box">
+          <div id="tabs"></div>
+          <div class="summary">
+            <span id="status" aria-live="polite">正在载入目录…</span
+            ><select id="sort" aria-label="排序">
+              <option>综合排序</option>
+              <option>最新年份</option>
+              <option>关联最多</option>
+            </select>
+          </div>
+          <div id="items"></div>
+          <div id="pages"></div>
+        </section>
+        <section class="box" id="visual">
+          <div class="toolbar">
+            <button id="prev" title="返回上一节点" aria-label="返回上一节点">
+              ←
+            </button>
+            <div class="grow">
+              <small id="crumb">成果关系图</small>
+              <h2 id="subject"></h2>
+            </div>
+            <select id="depth" aria-label="展开深度">
+              <option value="2">二度关系</option>
+              <option value="1">直接关系</option></select
+            ><button id="expand">放大图谱</button>
+          </div>
+          <div class="canvas">
+            <div id="graph"></div>
+            <div id="zoom">
+              <button id="plus" aria-label="放大">＋</button
+              ><button id="minus" aria-label="缩小">−</button
+              ><button id="fit">居中</button>
+            </div>
+            <div id="empty" hidden></div>
+          </div>
+          <div id="peek" hidden></div>
+          <div class="legend" id="legend"></div>
+          <div id="tip"></div>
+        </section>
+        <section class="box" id="detail"></section>
+      </section>
+      <footer>
+        武汉大学科学数据中心　·　公开目录与授权查询　　数据获取和使用条件以原始来源为准
+      </footer>
+    </main>
+    <dialog>
+      <div class="toolbar">
+        <h2 class="grow">数据来源与权限</h2>
+        <button id="close">关闭 ×</button>
+      </div>
+      <div id="sources"></div>
+    </dialog>
+  </body>
+</html>
